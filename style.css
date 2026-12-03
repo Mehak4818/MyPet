@@ -1,0 +1,133 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #fff4e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #493d38;
+}
+
+.game {
+    width: 90%;
+    max-width: 480px;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 30px #d8bba888;
+}
+
+h1 {
+    color: #db896a;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #a89589;
+    margin-bottom: 25px;
+}
+
+.pet {
+    font-size: 110px;
+    margin: 15px 0;
+    transition: transform 0.3s;
+}
+
+.pet:hover {
+    transform: scale(1.1);
+}
+
+.message {
+    background: #fff1e6;
+    padding: 12px;
+    border-radius: 12px;
+    margin: 15px 0 25px;
+    min-height: 42px;
+}
+
+.stat {
+    text-align: left;
+    margin: 17px 0;
+}
+
+.stat-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.bar {
+    height: 13px;
+    background: #eee9e5;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.hunger {
+    background: #f0a45c;
+}
+
+.happiness {
+    background: #e98aaf;
+}
+
+.energy {
+    background: #8caddd;
+}
+
+.cleanliness {
+    background: #85bfa4;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    border: none;
+    padding: 14px;
+    border-radius: 13px;
+    background: #f7dfce;
+    color: #654b3c;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #efc3a5;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.reset {
+    margin-top: 18px;
+    background: #f2eeee;
+    font-size: 12px;
+}
+
+.reset:hover {
+    background: #e6dddd;
+}
